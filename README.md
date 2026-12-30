@@ -1,8 +1,8 @@
-## Hi there 👋
+## Hola a todos 👋
 
-:computer: **Ingeniero de sistemas en la universidad Uniminuto.**
+:computer: **Ingeniero de sistemas**
 
-:pencil: **Estudiante activo.**
+:pencil: **Estudiante activo**
 
 :oncoming_automobile: **Amante a los vehiculos.**
 
